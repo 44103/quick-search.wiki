@@ -1,0 +1,6 @@
+- [Chrome Extension の作り方 (その3: Browser Action / Page Action)](https://qiita.com/sakaimo/items/129a785146e5873c42a6)
+- [manifest.jsonの書き方](https://note.com/aoko123/n/ndae498e3baf3)
+- [ポップアップから簡易スクレイピング](https://qiita.com/turara/items/25383e9ca43ee6267501)
+- [CSSのスタイルを動的に変更する方法](https://1-notes.com/javascript-dynamically-change-css/)
+- [Chrome機能拡張のイベントページについて](https://oxynotes.com/?p=8928)
+- [拡張機能を作る時の値の受け渡しについて](https://twotone.me/web/4865/)
